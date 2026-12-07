@@ -1,0 +1,28 @@
+{
+  "name": "poe2-speedrun-notes",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Desktop companion for Path of Exile 2 act speedruns: act route, gem vendor map and per-class notes.",
+  "author": "PoE2Speedrun Contributors",
+  "license": "MIT",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "electron .",
+    "backend": "python ../backend/main.py"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

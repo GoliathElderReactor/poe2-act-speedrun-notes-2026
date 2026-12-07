@@ -1,0 +1,4 @@
+# Runtime dependencies
+# The backend uses only the Python 3.12 standard library:
+# http.server, json, argparse, dataclasses, typing and urllib.parse.
+# Keep this file empty of pins so a fresh checkout runs without a virtualenv.
